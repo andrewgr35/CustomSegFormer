@@ -1,0 +1,9 @@
+{
+  "target_size": 512,
+  "lower_percentile": 1.0,
+  "upper_percentile": 99.0,
+  "clip_min": null,
+  "clip_max": null,
+  "ignore_zero": false,
+  "ignore_index": 255
+}
